@@ -644,4 +644,12 @@ GitHub: [https://github.com/yuan71058/dm72424-go](https://github.com/yuan71058/d
 
 ---
 
+## 请作者喝可乐
+
+如果这个项目对你有帮助，欢迎请作者喝一瓶可乐 🥤
+
+<img src="images/wechat_pay.png" alt="请作者喝可乐" width="260">
+
+---
+
 如果这个项目对你有帮助，请给一个 ⭐️ Star 支持一下！
